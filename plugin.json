@@ -1,0 +1,17 @@
+{
+  "name": "uxd-pricing-page-conversion-layout",
+  "displayName": "High-Clarity SaaS Pricing Pages, Anchoring, and Plan Comparison (Thiết kế trang bảng giá SaaS minh bạch, neo giá hợp lý và dễ so sánh gói)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-pricing-page-conversion-layout",
+  "homepage": "https://github.com/vbc-official",
+  "description": "High-Clarity SaaS Pricing Pages, Anchoring, and Plan Comparison | Thiết kế trang bảng giá SaaS minh bạch, neo giá hợp lý và dễ so sánh gói - Cấu trúc trang bảng giá SaaS và gói thuê",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-pricing-page-conversion-layout (Thiết kế trang bảng giá SaaS minh bạch, neo giá hợp lý và dễ so sánh gói) to my current task",
+    "Validate inputs and checklist for uxd-pricing-page-conversion-layout"
+  ]
+}
